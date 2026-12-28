@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <defs>
+    <linearGradient id="hull" x1=".1" y1=".8" x2="1" y2=".2">
+      <stop stop-color="#263540"/><stop offset=".22" stop-color="#344954"/><stop offset=".72" stop-color="#4a6070"/><stop offset="1" stop-color="#334856"/>
+    </linearGradient>
+    <linearGradient id="steel" x2="0" y2="1">
+      <stop stop-color="#b6c5ce"/><stop offset=".42" stop-color="#8da2b0"/><stop offset="1" stop-color="#596f7e"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".3" y2="1">
+      <stop stop-color="#12202c"/><stop offset=".55" stop-color="#355567"/><stop offset="1" stop-color="#182d39"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#142736" stop-opacity=".49"/><stop offset="1" stop-color="#142736" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="80" cy="91" rx="78" ry="17" fill="url(#shadow)" transform="rotate(-11 80 91)"/>
+  <!-- Deck and hull -->
+  <path d="M4 72q22-16 70-22l51-7 31 10-33 20-81 19Z" fill="#85959c" stroke="#354753" stroke-width="2"/>
+  <path d="M4 71q22 11 41 8l111-26-7 26-100 24q-13 3-33-6Z" fill="url(#hull)"/>
+  <path d="M5 72q13 8 26 8l8 24-21-6Z" fill="#1a2836" opacity=".8"/>
+  <path d="M16 96q18 7 31 5l102-25" fill="none" stroke="#1e2c38" stroke-width="6"/>
+  <path d="M19 100q13 5 26 4l101-25" fill="none" stroke="#954735" stroke-width="3"/>
+  <!-- Aft loading platform, funnel and ventilation grilles -->
+  <path d="m80 45 47-7 19 9-43 10Z" fill="#b6c2c7"/>
+  <path d="m103 57 43-10v8l-43 11Z" fill="url(#steel)"/>
+  <path d="m106 49-2-26 13 4 4 22Z" fill="#627681"/>
+  <path d="m117 27 8-2 5 21-9 3Z" fill="#9cabb4"/>
+  <path d="m104 23 9-2 12 4 1 7-8 2-13-3Z" fill="#263743"/>
+  <path d="m114 54 25-6" stroke="#455d6a" stroke-width="4" stroke-dasharray="3 2"/>
+  <!-- Wheelhouse and mast -->
+  <path d="m43 48 36 4 29-8v20l-34 9-31-7Z" fill="#637886"/>
+  <path d="m74 52 34-8v20l-34 9Z" fill="url(#steel)"/>
+  <path d="m49 58 21 4m8-1 26-7" stroke="#263845" stroke-width="4" stroke-dasharray="4 3"/>
+  <path d="m41 38 31 3 32-7-4 15-29 8-26-5Z" fill="#758b99"/>
+  <path d="m71 41 33-7-4 15-29 8Z" fill="#a6b7c0"/>
+  <path d="m44 40 24 3v10l-22-4Zm31 3 25-6-2 10-23 6Z" fill="url(#glass)"/>
+  <path d="M52 40v12m9-11v12m22-13v13m9-16v12" stroke="#b5c2ca" stroke-width="2"/>
+  <path d="m38 36 36-7 33 3-35 9-34-3Z" fill="#d2d9dd" stroke="#546a78" stroke-width="1.7"/>
+  <path d="M75 34V6m-14 9h27M66 23h17M66 35l9-18 10 16" stroke="#344959" stroke-width="3" fill="none"/>
+  <!-- Bow fittings and railings -->
+  <path d="M27 68h12m-6-6v8" stroke="#344853" stroke-width="5"/>
+  <path d="M6 72v-7q20 10 40 7l68-15 2 6 39-10M16 69v7m13-4v7m14-6v6m14-9v7m15-10v7m15-11v7m14-10v7m16-11v6m13-9v6m13-9v6m12-9v6" fill="none" stroke="#425564" stroke-width="1.7"/>
+  <path d="M5 72q18 10 40 7l111-26" fill="none" stroke="#bccbd1" stroke-width="2.5"/>
+  <path d="m50 87 65-15" stroke="#192d3a" stroke-width="4" stroke-dasharray="5 7"/>
+</svg>

@@ -2,7 +2,8 @@ export const $ = selector => document.querySelector(selector);
 export const icon = name => `<svg aria-hidden="true"><use href="/icons.svg#${name}"/></svg>`;
 export const statuses = ['Available', 'In maintenance', 'Out of service'];
 export const types = ['Inspection', 'Preventive', 'Repair'];
-export const categories = ['Vehicles', 'Communications', 'Power', 'Optics', 'Medical', 'Support'];
+export const branches = ['Army', 'Navy', 'Air Force'];
+export const categories = ['Vehicles', 'Vessels', 'Aircraft', 'Communications', 'Power', 'Optics', 'Medical', 'Support'];
 export const options = values => values.map(value => `<option>${value}</option>`).join('');
 export const tones = ['green', 'amber', 'red'];
 
@@ -41,12 +42,14 @@ export function badge(status) {
 
 const illustrations = {
   Vehicles: 'utility', Communications: 'radio', Power: 'generator',
-  Optics: 'optics', Medical: 'medical', Support: 'tent'
+  Optics: 'optics', Medical: 'medical', Support: 'tent', Aircraft: 'aircraft', Vessels: 'vessel'
 };
 
 export function thumbnail(item) {
   let illustration = illustrations[item.category];
   if (item.category === 'Vehicles' && /truck/i.test(item.name)) illustration = 'truck';
+  if (item.category === 'Aircraft' && /helicopter/i.test(item.name)) illustration = 'helicopter';
+  if (item.category === 'Vessels' && /boat/i.test(item.name)) illustration = 'boat';
   if (item.category === 'Communications' && /satellite/i.test(item.name)) illustration = 'satellite';
   return `<img class="thumbnail" src="/equipment/${illustration}.svg" alt="">`;
 }

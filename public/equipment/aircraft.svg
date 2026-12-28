@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <defs>
+    <linearGradient id="body" x1=".45" y1=".36" x2=".6" y2=".7">
+      <stop stop-color="#7f929d"/><stop offset=".24" stop-color="#d8e1e5"/><stop offset=".47" stop-color="#a2b3c0"/><stop offset=".81" stop-color="#6b808f"/><stop offset="1" stop-color="#3a4c58"/>
+    </linearGradient>
+    <linearGradient id="wing" x2=".5" y2="1">
+      <stop stop-color="#7f919e"/><stop offset=".46" stop-color="#a4b3bf"/><stop offset="1" stop-color="#e1e8eb"/>
+    </linearGradient>
+    <linearGradient id="nacelle" x1=".2" y1=".3" x2=".8" y2=".8">
+      <stop stop-color="#8a9ba7"/><stop offset=".4" stop-color="#c5d1d9"/><stop offset="1" stop-color="#384d5c"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#142736" stop-opacity=".45"/><stop offset="1" stop-color="#142736" stop-opacity="0"/>
+    </radialGradient>
+    <g id="engine">
+      <path d="M-5-7 19-16q9-2 12 8L5 8Z" fill="url(#nacelle)" stroke="#647989"/>
+      <ellipse rx="8" ry="10" fill="#253744" stroke="#7f8e98" stroke-width="2" transform="rotate(-30)"/>
+      <g transform="translate(-4 2) rotate(-35)">
+        <path d="M0-21q5-4 2 20h-3ZM0 21q-5 4-2-20h3ZM-15 0q-3-4 16-2v3ZM15 0q3 4-16 2v-3Z" fill="#14212a" stroke="#172630"/>
+        <circle r="4" fill="#60737f" stroke="#17212b"/>
+      </g>
+    </g>
+  </defs>
+  <ellipse cx="83" cy="98" rx="74" ry="13" fill="url(#shadow)" transform="rotate(-6 83 98)"/>
+  <!-- Far wing and tailplane -->
+  <path d="M5 30 16 25 93 39 72 57 5 34Z" fill="url(#wing)" stroke="#697d8b" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M18 29 78 42" stroke="#7c8d9a" stroke-width="1.3"/>
+  <use href="#engine" transform="translate(29 46) scale(.92)"/>
+  <path d="m88 25 9-4 33 4 28 10-9 7-32-10Z" fill="url(#wing)" stroke="#607381" stroke-width="1.5"/>
+  <!-- Tapered fuselage and fin -->
+  <path d="M21 85Q22 66 42 57l48-20 26-9 21-6q7 0 4 7l-33 28-49 37q-12 8-28 2-11-4-10-11Z" fill="url(#body)" stroke="#50616f" stroke-width="1.6"/>
+  <path d="m104 38 19-28 15-6-3 25-17 9Z" fill="url(#wing)" stroke="#617888" stroke-width="1.6"/>
+  <path d="m134 8-4 22" stroke="#798d99" stroke-width="2"/>
+  <path d="m115 32 13-6 30 8-10 7Z" fill="url(#wing)" stroke="#607381" stroke-width="1.4"/>
+  <!-- Cockpit, nose and cabin windows -->
+  <path d="m28 69 11 2 10-4 8 5-16 6-16-3Z" fill="#172d3c"/>
+  <path d="m40 70 1 8m6-10 4 7" stroke="#c0cdd3" stroke-width="1.8"/>
+  <path d="M23 80q-6 13 10 16 8 0 8-7T23 80" fill="#354855"/>
+  <path d="m57 78 32-20" stroke="#253d4f" stroke-width="4" stroke-dasharray="4 5"/>
+  <path d="m44 94 58-40" stroke="#455e6e" stroke-width="1.6"/>
+  <!-- High near wing and engine -->
+  <path d="M59 51q9-9 26-10l71 43-13 10-80-36Z" fill="url(#wing)" stroke="#5e7282" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="m93 50 59 35m-21-9 6-5" stroke="#7f909d" stroke-width="1.5"/>
+  <path d="m64 51 82 39" stroke="#d8e1e5" stroke-width="2"/>
+  <use href="#engine" transform="translate(92 76) scale(1.15)"/>
+</svg>

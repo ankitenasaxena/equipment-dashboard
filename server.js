@@ -17,6 +17,7 @@ export function createApp(provider = process.env.API_URL || 'http://127.0.0.1:30
   app.route('/api/equipment').get(forward).post(forward);
   app.route(/^\/api\/equipment\/\d+$/).get(forward).patch(forward).delete(forward);
   app.route('/api/maintenance').get(forward).post(forward);
+  app.route(/^\/api\/maintenance\/\d+$/).patch(forward).delete(forward);
   app.use('/api', (req, res) => res.status(404).json({ error: 'Unknown dashboard endpoint.' }));
   app.use((err, req, res, next) => {
     res.status(err.status || 500).json({ error: err.status === 413 ? 'Request exceeds 16 KB.' : 'Request failed.' });
