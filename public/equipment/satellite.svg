@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <defs>
+    <radialGradient id="shadow">
+      <stop stop-color="#151912" stop-opacity=".48"/><stop offset="1" stop-color="#151912" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dish" x1=".2" y1="0" x2=".5" y2="1">
+      <stop stop-color="#8d9ba0"/><stop offset=".22" stop-color="#c3c9c9"/><stop offset=".7" stop-color="#e2e5e4"/><stop offset="1" stop-color="#f7f9f7"/>
+    </linearGradient>
+    <linearGradient id="back" x2=".1" y2="1">
+      <stop stop-color="#929e9e"/><stop offset=".7" stop-color="#737e7e"/><stop offset="1" stop-color="#485350"/>
+    </linearGradient>
+    <path id="legs" d="m36 102 49-32 44 29M85 70l7 41"/>
+  </defs>
+  <ellipse cx="82" cy="104" rx="64" ry="13" fill="url(#shadow)"/>
+  <path d="m54 92 35 4 25-9" fill="none" stroke="#303523" stroke-width="3"/>
+  <use href="#legs" stroke="#2b3021" stroke-width="7" fill="none"/>
+  <use href="#legs" stroke="#69704f" stroke-width="3" fill="none"/>
+  <path d="M29 103h13m44 9h13m25-12h12" stroke="#1f251c" stroke-width="5"/>
+  <rect x="74" y="58" width="25" height="24" rx="3" fill="#444b35"/>
+  <path d="m92 68 14-14v17L92 82Z" fill="#292e21"/>
+  <!-- Dish with radial panels -->
+  <g transform="translate(77 47) rotate(-33)">
+    <path d="M-57 0c1 46 112 46 114 0" fill="url(#back)" stroke="#505a5b" stroke-width="1.6"/>
+    <ellipse rx="57" ry="29" fill="url(#dish)" stroke="#728085" stroke-width="2.5"/>
+    <ellipse rx="55" ry="27" fill="none" stroke="#edefed" stroke-width="2.2"/>
+    <path d="M-55 0H55M0-27v54M-39-19l78 38M-39 19l78-38" stroke="#7c8787" opacity=".36" stroke-width="1.3"/>
+    <ellipse rx="10" ry="6" fill="#9fa7a8" stroke="#808b8b"/>
+    <!-- Feed assembly -->
+    <path d="M-50 13 0-40 49 13M0-40V0" fill="none" stroke="#39403c" stroke-width="2.8" stroke-linejoin="round"/>
+    <rect x="-10" y="-46" width="20" height="11" rx="3" fill="#414838"/>
+    <path d="M-5-36H5l3 8H-8Z" fill="#676f5a" stroke="#292d23"/>
+    <ellipse cy="-45" rx="10" ry="3" fill="#7f886c"/>
+    <ellipse cy="-28" rx="8" ry="3" fill="#29302a"/>
+  </g>
+</svg>

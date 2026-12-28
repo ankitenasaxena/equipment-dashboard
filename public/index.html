@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Equipment dashboard · Sentinel</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/dashboard.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#dashboard"><img src="/mark.svg" alt="">Sentinel</a>
+      <nav aria-label="Main">
+        <a href="#dashboard"><svg><use href="/icons.svg#dashboard"/></svg>Dashboard</a>
+        <a href="#maintenance"><svg><use href="/icons.svg#wrench"/></svg>Maintenance</a>
+      </nav>
+      <span id="connection" role="status">Connecting</span>
+      <a href="/management" target="_blank" rel="noopener" class="external">Management API<svg><use href="/icons.svg#arrow"/></svg></a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="page-title">
+      <h1>Equipment overview</h1>
+      <div class="actions">
+        <span id="updated"></span>
+        <button id="refresh" class="button square" aria-label="Refresh data" title="Refresh data">
+          <svg><use href="/icons.svg#refresh"/></svg>
+        </button>
+        <button id="add" class="button primary" disabled>
+          <svg><use href="/icons.svg#plus"/></svg><span>Add equipment</span>
+        </button>
+      </div>
+    </div>
+    <div id="error" class="error" role="alert" hidden>
+      <svg><use href="/icons.svg#alert"/></svg><span></span><button class="text-button">Retry</button>
+    </div>
+    <div id="summary" aria-label="Inventory totals" role="group"></div>
+    <section class="panel" aria-labelledby="table-title">
+      <div class="toolbar">
+        <h2 id="table-title">Equipment inventory</h2>
+        <div class="filters">
+          <label class="search">
+            <svg><use href="/icons.svg#search"/></svg>
+            <input id="query" type="search" aria-label="Search equipment" placeholder="Search equipment..." maxlength="100">
+          </label>
+          <select id="category" aria-label="Filter by category">
+            <option value="">All categories</option>
+          </select>
+          <select id="status" aria-label="Filter by status">
+            <option value="">All statuses</option>
+          </select>
+          <select id="type" aria-label="Filter by maintenance type" hidden>
+            <option value="">All types</option>
+          </select>
+        </div>
+      </div>
+      <table aria-labelledby="table-title">
+        <thead></thead>
+        <tbody></tbody>
+      </table>
+      <div id="empty" role="status">Loading equipment…</div>
+      <div id="paging" hidden>
+        <span id="range" aria-live="polite"></span>
+        <div id="pages" aria-label="Pagination" role="group"></div>
+      </div>
+    </section>
+    <footer>Defence Equipment &amp; Maintenance Tracker <span>·</span> Fictional demo data</footer>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

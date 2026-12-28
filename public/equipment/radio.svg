@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <defs>
+    <linearGradient id="rubber" x2="1" y2=".1">
+      <stop stop-color="#111516"/><stop offset=".25" stop-color="#515756"/><stop offset="1" stop-color="#1b2021"/>
+    </linearGradient>
+    <linearGradient id="face" x2=".2" y2="1">
+      <stop stop-color="#444a48"/><stop offset=".7" stop-color="#252a28"/><stop offset="1" stop-color="#1a1e1c"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#151912" stop-opacity=".55"/><stop offset="1" stop-color="#151912" stop-opacity="0"/>
+    </radialGradient>
+    <g id="knob">
+      <rect width="11" height="12" rx="2" fill="url(#rubber)" stroke="#141615"/>
+      <ellipse cx="5.5" cy="1.2" rx="5.3" ry="1.4" fill="#646b67"/>
+    </g>
+  </defs>
+  <ellipse cx="78" cy="110" rx="43" ry="8" fill="url(#shadow)"/>
+  <g transform="translate(9 -1) rotate(11 80 60)">
+    <!-- Antenna and dials -->
+    <path fill="url(#rubber)" d="M44 43V16l2-4 1-2 1-1h3l2 2 1 4 2 28Z"/>
+    <rect x="42" y="32" width="16" height="14" rx="3" fill="url(#rubber)"/>
+    <use href="#knob" x="66" y="35"/><use href="#knob" x="82" y="34"/>
+    <path fill="#555b54" d="m38 43 10-4 54-1 1 6-54 5Z"/>
+    <path fill="url(#face)" stroke="#151918" stroke-width="2" d="m48 45 51-4q5 0 5 6v56q0 5-5 5l-49 8Z"/>
+    <path fill="url(#rubber)" d="m38 43 15 3-1 70-14-7q-4-2-4-9V49q0-5 4-6Z"/>
+    <path d="m40 59-1 23" stroke="#121514" stroke-width="7" stroke-linecap="round"/>
+    <path d="m41 49 4 1-1 6-4-1Z" fill="#e59035"/>
+    <g transform="matrix(1 -.112 0 1 56 48)">
+      <!-- Speaker, display and keypad -->
+      <path d="M4 4h34M4 9h34M4 14h34M4 19h34" stroke="#131817" stroke-width="3" stroke-linecap="round"/>
+      <rect x="2" y="24" width="38" height="15" rx="2" fill="#a4b392" stroke="#101512" stroke-width="4"/>
+      <path stroke="#606a4e" stroke-width="2" d="M8 30h21M8 34h13m12-4h2m-2 4h2"/>
+      <rect x="2" y="43" width="38" height="19" rx="3" fill="#111411"/>
+      <path d="M5 47h32M5 53h32M5 59h32" stroke="#59605a" stroke-width="3" stroke-dasharray="8 4"/>
+      <path d="M29 47h8" stroke="#de973d" stroke-width="3"/>
+    </g>
+    <path d="M50 47v65" stroke="#777976" opacity=".55" stroke-width="2"/>
+    <path d="M53 46l46-4" stroke="#828783" stroke-width="1.5"/>
+  </g>
+</svg>

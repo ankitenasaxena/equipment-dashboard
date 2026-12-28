@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <defs>
+    <radialGradient id="shadow">
+      <stop stop-color="#151912" stop-opacity=".52"/><stop offset="1" stop-color="#151912" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1=".1" y1=".2" x2=".8" y2=".9">
+      <stop stop-color="#383f2c"/><stop offset=".24" stop-color="#818b5b"/><stop offset=".55" stop-color="#59623e"/><stop offset=".85" stop-color="#313625"/><stop offset="1" stop-color="#212619"/>
+    </linearGradient>
+    <linearGradient id="rubber" x1=".2" y1=".1" x2=".8" y2=".9">
+      <stop stop-color="#171b18"/><stop offset=".3" stop-color="#464c48"/><stop offset=".64" stop-color="#2b2d26"/><stop offset="1" stop-color="#151813"/>
+    </linearGradient>
+    <radialGradient id="glass" cx=".35" cy=".8" r=".7">
+      <stop stop-color="#508897"/><stop offset=".5" stop-color="#234553"/><stop offset="1" stop-color="#101c22"/>
+    </radialGradient>
+    <g id="barrel" transform="rotate(33)">
+      <path fill="url(#rubber)" stroke="#131915" stroke-width="2" d="M-16-66v-16q0-8 16-8t16 8v16Z"/>
+      <path d="M-16-81q15-8 32 0m-32 5q15-7 32 0" stroke="#202420" stroke-width="2" fill="none"/>
+      <path fill="url(#body)" stroke="#303421" stroke-width="1.5" d="M-26-5v-44q0-18 9-20 16-6 32 0 12 3 12 20v44Z"/>
+      <path d="M-25-48q21-21 50 0M-24-40q21-20 48 0" stroke="#2c3223" stroke-width="3" fill="none"/>
+      <path d="M-17-40q17-10 34 0v15q-17-8-34 0Z" fill="#262d1c" opacity=".33"/>
+      <path d="M-27 0v-12c0-28 54-28 54 0V0Z" fill="url(#rubber)"/>
+      <ellipse rx="27" ry="21" fill="#20241e" stroke="#151813" stroke-width="2"/>
+      <ellipse rx="22" ry="16.5" fill="#131714" stroke="#515649" stroke-width="2"/>
+      <ellipse rx="18" ry="13" fill="url(#glass)"/>
+      <path d="M-14 0q2-11 22-10Q-4-7-14 0" fill="#9aafb0" opacity=".7"/>
+    </g>
+  </defs>
+  <g transform="translate(5 7) scale(.93)">
+  <ellipse cx="76" cy="98" rx="67" ry="15" fill="url(#shadow)" transform="rotate(9 76 98)"/>
+  <use href="#barrel" x="35" y="75"/>
+  <path d="m48 60 22-30 48 14-22 41Z" fill="url(#rubber)"/>
+  <path d="m52 42 14-19 50 12-13 23Z" fill="url(#body)"/>
+  <use href="#barrel" transform="translate(99 89) scale(1.06)"/>
+  <!-- Focusing wheel -->
+  <g transform="translate(79 54) rotate(33)">
+    <rect x="-11" y="-19" width="22" height="20" rx="3" fill="url(#rubber)"/>
+    <path d="M-11-12q10-10 22 0m-22 5q10-10 22 0" stroke="#151913" stroke-width="2" fill="none"/>
+    <ellipse rx="11" ry="8" fill="#171b15" stroke="#383c2c"/>
+    <ellipse rx="6" ry="4" fill="#393e2e"/>
+  </g>
+  </g>
+</svg>

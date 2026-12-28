@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <defs>
+    <linearGradient id="canvas" x2="0" y2="1">
+      <stop stop-color="#8a8b61"/><stop offset=".13" stop-color="#acac7c"/><stop offset=".23" stop-color="#878b59"/><stop offset="1" stop-color="#5a5e43"/>
+    </linearGradient>
+    <linearGradient id="paint" x2=".1" y2="1">
+      <stop stop-color="#929862"/><stop offset=".5" stop-color="#737853"/><stop offset="1" stop-color="#484f33"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".3" y2="1">
+      <stop stop-color="#1c2b2a"/><stop offset=".55" stop-color="#47605d"/><stop offset="1" stop-color="#223232"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#151912" stop-opacity=".6"/><stop offset="1" stop-color="#151912" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tire" cx=".4" cy=".35">
+      <stop stop-color="#4d534b"/><stop offset=".75" stop-color="#2d302b"/><stop offset="1" stop-color="#151714"/>
+    </radialGradient>
+    <g id="wheel">
+      <path d="M-8-15H0V15H-8Q-19 15-19 0T-8-15" fill="#131611"/>
+      <ellipse rx="12" ry="15" fill="url(#tire)" stroke="#121510" stroke-width="2" stroke-dasharray="3 2"/>
+      <ellipse rx="6.6" ry="8.4" fill="#24261f" stroke="#909173" stroke-width="1.5"/>
+      <ellipse rx="4.5" ry="5.5" fill="#636647" stroke="#464a36" stroke-width="2.5" stroke-dasharray="2 1"/>
+      <ellipse rx="2" ry="3.5" fill="#22261e"/>
+    </g>
+    <g id="seam" fill="none">
+      <path d="M0 0q6 1 5 43" stroke="#42432c" stroke-width="2.5"/>
+      <path d="M0 1q6-1 7 42" stroke="#b2b483" stroke-width="1"/>
+    </g>
+  </defs>
+  <ellipse cx="78" cy="96" rx="80" ry="17" fill="url(#shadow)" transform="rotate(-7 78 96)"/>
+  <use href="#wheel" transform="translate(30 94) scale(.9)"/>
+  <path fill="#25261f" d="m12 66 143-21v31L48 99 10 91Z"/>
+  <!-- Cargo canvas and tailgate -->
+  <path fill="#505239" d="M49 60V32q0-12 12-12l52-10 39 3 3 49-64 13Z"/>
+  <path fill="#979968" d="m53 23 54-14 39 3-58 14Z"/>
+  <path fill="url(#canvas)" d="m87 24 59-12q9-1 10 13v28L93 66l-1-26q0-10-5-16Z"/>
+  <use href="#seam" x="89" y="24"/><use href="#seam" x="110" y="20"/><use href="#seam" x="129" y="16"/>
+  <path d="m96 60 59-12v16L96 77Z" fill="#626548" stroke="#424432" stroke-width="2"/>
+  <path d="m98 65 56-12m-56 18 56-12" stroke="#858b60" stroke-width="2"/>
+  <path d="M102 59v16m21-20v16m26-21v15m-56 13 65-14" stroke="#343722" stroke-width="4"/>
+  <!-- Cab -->
+  <path d="m13 42 16-10 42-5 15 4 4 45-37 17L8 84Z" fill="#63694a"/>
+  <path d="m12 39 29-9 43 2-25 12Z" fill="#a3a778"/>
+  <path d="m11 39 48 4 27-11v5L59 48l-48-4Z" fill="#454a32"/>
+  <path fill="url(#paint)" d="m60 47 26-11 5 46-36 9Z"/>
+  <path fill="url(#glass)" stroke="#272f23" stroke-width="2.5" d="m15 46 17 1-1 17-19-2Zm21 2 19 1-2 17-18-2Zm27 1 17-8 1 17-19 7Z"/>
+  <path fill="#adc9c3" opacity=".34" d="m16 47 13 1-16 12Zm21 2 11 1-12 12Z"/>
+  <path stroke="#353c27" stroke-width="1.6" fill="none" d="m60 48 24-10 1 32-25 7Z"/>
+  <path stroke="#1d201a" stroke-width="3" d="m74 65 6-2M57 67l-1-15 8 1"/>
+  <rect x="59" y="49" width="6" height="12" rx="1" fill="#272f21"/>
+  <path fill="#333821" d="m10 64 45 4-2 18L9 81Z"/>
+  <path stroke="#161911" stroke-width="3" d="m13 67 39 4m-39 1 39 4m-40 1 39 4"/>
+  <path d="m5 80 49 6v12L4 92Z" fill="#282c20"/>
+  <path d="m5 81 49 6" stroke="#8a8d66" stroke-width="1.6"/>
+  <path stroke="#f6dfad" stroke-width="5" d="m9 86 8 1m22 2 10 1"/>
+  <path fill="#3c412f" d="m51 89 7-13 20-5 7 13-3 11-33 3Z"/>
+  <path fill="none" stroke="#868d62" stroke-width="3" d="m51 86 7-11 20-5 7 10"/>
+  <path d="m83 80 14-3v11l-14 4Z" fill="#666b4e" stroke="#292b20" stroke-width="2"/>
+  <use href="#wheel" transform="translate(67 95)"/>
+  <use href="#wheel" transform="translate(113 84) scale(.93)"/>
+  <use href="#wheel" transform="translate(139 78) scale(.9)"/>
+</svg>

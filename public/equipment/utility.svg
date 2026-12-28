@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <defs>
+    <linearGradient id="metal" x2=".2" y2="1">
+      <stop stop-color="#a4aa77"/><stop offset=".55" stop-color="#788054"/><stop offset="1" stop-color="#50573b"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".2" y2="1">
+      <stop stop-color="#162322"/><stop offset=".6" stop-color="#47605d"/><stop offset="1" stop-color="#223232"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#151912" stop-opacity=".62"/><stop offset="1" stop-color="#151912" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tire" cx=".4" cy=".35">
+      <stop stop-color="#4d534b"/><stop offset=".75" stop-color="#2d302b"/><stop offset="1" stop-color="#151714"/>
+    </radialGradient>
+    <g id="wheel">
+      <path d="M-8-17H0V17H-8Q-21 17-21 0T-8-17" fill="#151814"/>
+      <ellipse rx="14" ry="17" fill="url(#tire)" stroke="#121510" stroke-width="2" stroke-dasharray="3 2"/>
+      <ellipse rx="8" ry="10" fill="#21241e" stroke="#8a8c6f" stroke-width="1.5"/>
+      <ellipse rx="5" ry="7" fill="#64684b" stroke="#464a36" stroke-width="3" stroke-dasharray="2"/>
+      <ellipse rx="2.4" ry="3.5" fill="#21261f"/>
+    </g>
+  </defs>
+  <ellipse cx="79" cy="95" rx="80" ry="18" fill="url(#shadow)" transform="rotate(-6 79 95)"/>
+  <use href="#wheel" transform="translate(35 90) scale(.92)"/>
+  <path fill="#22241e" d="m20 74 125-23-1 28-84 22-43-6Z"/>
+  <path fill="url(#tire)" stroke="#191c16" stroke-width="3" stroke-dasharray="3 2" d="M135 33h12q11 0 11 18t-11 18h-12Z"/>
+  <path fill="#494f34" d="m6 62 33-18 20-25 45-5 38 11 4 48-90 17-50-5Z"/>
+  <!-- Roof, hood and windshield -->
+  <path fill="#9b9d73" d="m55 19 48-7 39 8-43 8Z"/>
+  <path fill="#393e2a" d="m53 19 46 7 43-7v5l-43 8-47-8Z"/>
+  <path fill="url(#glass)" stroke="#242c22" stroke-width="2" d="m55 25 36 6-13 20-39-6Z"/>
+  <path fill="#b4c7bb" opacity=".3" d="m54 26 16 3-25 15-4-.5Zm20 3 7 1-25 16-6-1Z"/>
+  <path fill="#303721" d="m72 26 3 1-14 22-3-1Z"/>
+  <path fill="#858b60" d="m37 45 46 7-28 16-49-6Z"/>
+  <path fill="#aab082" d="m38 46 37 6-21 12-41-4Z"/>
+  <path fill="#626749" d="m38 49 25 4-14 7-27-3Z"/>
+  <path fill="#26291e" d="m24 57 26 2v3l-26-3Z"/>
+  <!-- Doors and body -->
+  <path fill="url(#metal)" stroke="#464930" d="m54 67 26-15 18-20 44-8 4 45-92 20Z"/>
+  <path fill="url(#glass)" stroke="#333722" stroke-width="2.5" d="m88 53 12-18 13-2v15Zm30-21 19-4 2 15-21 4Z"/>
+  <path d="m91 59 23-5 1 22-23 4Zm27-5 23-5M85 58l58-12" stroke="#45492e" fill="none" stroke-width="1.5"/>
+  <path d="m103 58 7-1m20-5 6-1M92 83l24-5" stroke="#22261d" stroke-width="3"/>
+  <path d="m86 55-6-11" stroke="#262a1f" stroke-width="3"/>
+  <rect x="73" y="39" width="11" height="9" rx="2" fill="#353a2b"/>
+  <!-- Front -->
+  <path fill="#575e3e" d="m6 62 49 5-1 23-50-5Z"/>
+  <path stroke="#171a15" stroke-width="3" d="m19 67-1 13m6-12-1 12m6-12-1 13m6-13-1 13m6-12-1 13"/>
+  <g fill="#ece4c2" stroke="#282e22" stroke-width="2.5">
+    <circle cx="11" cy="72" r="5"/><circle cx="47" cy="76" r="5"/>
+  </g>
+  <path fill="#22261e" d="m3 81 53 6 10-4v10l-12 5-51-7Z"/>
+  <path stroke="#82846d" stroke-width="2" d="m4 82 50 6 9-3"/>
+  <path fill="#21241c" d="M57 92q0-25 17-25 16 0 18 19l-34 8Zm56-12q1-24 16-24 15-1 16 18Z"/>
+  <path stroke="#585f40" stroke-width="6" fill="none" d="m53 84 8-17 19-4 12 15m21-5 6-14 17-4 10 12"/>
+  <path stroke="#adb383" stroke-width="2" fill="none" d="m53 80 8-15 19-4m33 10 6-14 17-4"/>
+  <use href="#wheel" transform="translate(76 91)"/>
+  <use href="#wheel" transform="translate(132 78) scale(.93)"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <defs>
+    <radialGradient id="shadow">
+      <stop stop-color="#151912" stop-opacity=".62"/><stop offset="1" stop-color="#151912" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="roof" x2=".15" y2="1">
+      <stop stop-color="#acb07b"/><stop offset=".5" stop-color="#858f58"/><stop offset="1" stop-color="#707a46"/>
+    </linearGradient>
+    <linearGradient id="side" x2=".15" y2="1">
+      <stop stop-color="#363d25"/><stop offset=".45" stop-color="#626a41"/><stop offset=".86" stop-color="#535d35"/><stop offset="1" stop-color="#414a2c"/>
+    </linearGradient>
+    <linearGradient id="front" x2=".7" y2=".5">
+      <stop stop-color="#535e3b"/><stop offset=".45" stop-color="#838e55"/><stop offset="1" stop-color="#555f35"/>
+    </linearGradient>
+    <g id="window">
+      <rect width="22" height="15" rx="1" fill="#232a19" stroke="#3d432a" stroke-width="2"/>
+      <path d="M11 0v15M0 7h22" stroke="#515b35" stroke-width="1.5"/>
+      <path d="M-2-2h26" stroke="#898d5c" stroke-width="4"/>
+    </g>
+  </defs>
+  <ellipse cx="78" cy="93" rx="81" ry="19" fill="url(#shadow)"/>
+  <path d="m9 94 8-44 38-30 36 41 4 43Z" fill="url(#front)" stroke="#505835" stroke-width="1.6"/>
+  <path fill="url(#side)" d="m89 57 52-12 9 43-56 16Z"/>
+  <path d="m55 20 52-8 36 34-54 14Z" fill="url(#roof)" stroke="#636948" stroke-width="1.5"/>
+  <!-- Ridge and stitched seams -->
+  <path d="m56 21 51-8m-92 39 40-32 35 39 52-13" stroke="#9ea66a" stroke-width="3" fill="none"/>
+  <path d="m80 17 36 36 6 42M21 55l60 7M15 49l-4 45m78-36 5 46" stroke="#434c2c" stroke-width="2" fill="none"/>
+  <path d="m82 17 36 36m-29 4q8-4 24-5l-34-2Z" fill="#b0af78" opacity=".5"/>
+  <use href="#window" transform="matrix(.83 -.22 .13 1 96 68)"/>
+  <use href="#window" transform="matrix(.83 -.22 .13 1 121 61)"/>
+  <path d="M9 91 94 101l56-16" stroke="#30361e" stroke-width="6" fill="none"/>
+  <path d="m27 96 6-43 41 5 4 44Z" fill="#1e2416"/>
+  <path d="m28 96 17-28 23 31Z" fill="#12160f"/>
+  <!-- Rolled canvas entry -->
+  <path d="M30 53h10L27 97Zm44 4-12-1q10 21 14 46Z" fill="#89945a"/>
+  <path d="M30 53l46 5" stroke="#383e26" stroke-width="8"/>
+  <path d="M30 51l46 5" stroke="#939a62" stroke-width="5"/>
+  <path d="m16 50-14 48m87-38 16 52m38-65 15 44" stroke="#64664d" stroke-width="1.8"/>
+  <path d="M1 98h7m93 13h8m44-20h7" stroke="#343523" stroke-width="3"/>
+</svg>
